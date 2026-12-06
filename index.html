@@ -349,7 +349,7 @@
     font-weight: var(--display-weight);
   }
   .projects-header h2 em { font-style: var(--display-style); color: var(--accent); }
-  .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px,1fr)); gap: 1.5rem; }
+  .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 420px)); justify-content: center; gap: 1.5rem; }
   .project-card {
     background: var(--white); border: 1px solid var(--paper-dark); border-radius: var(--radius);
     overflow: hidden; display: flex; flex-direction: column;
@@ -647,14 +647,6 @@
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-right">
-      <!--
-        RESUME BUTTON — update href to your Google Drive PDF link when ready.
-        Format: https://drive.google.com/uc?export=download&id=YOUR_FILE_ID
-      -->
-      <a href="https://drive.google.com/file/d/1hMpEDaTVTFUpNnCcAAIrJqCJIAKbQp11/view?usp=sharing"
-         target="_blank" rel="noopener" class="nav-resume">
-        &#x2913; Resume
-      </a>
       <a href="#contact" class="nav-cta">Get in Touch</a>
       <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
         <span></span><span></span><span></span>
